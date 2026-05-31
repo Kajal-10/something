@@ -1,0 +1,335 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,sans-serif;
+}
+
+body{
+background:#05010a;
+color:white;
+overflow:hidden;
+height:100vh;
+}
+
+.bg{
+position:fixed;
+inset:0;
+background:
+radial-gradient(circle at 20% 20%,#ff4fa855,transparent 30%),
+radial-gradient(circle at 80% 80%,#9d6dff33,transparent 30%),
+linear-gradient(135deg,#05010a,#13031d,#05010a);
+z-index:-5;
+}
+
+.stars{
+position:fixed;
+inset:0;
+background-image:radial-gradient(white 1px,transparent 1px);
+background-size:40px 40px;
+opacity:.15;
+z-index:-4;
+}
+
+.screen{
+position:absolute;
+inset:0;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+padding:25px;
+opacity:0;
+pointer-events:none;
+transition:1.2s;
+}
+
+.screen.active{
+opacity:1;
+pointer-events:auto;
+}
+
+.content{
+max-width:850px;
+}
+
+.tiny{
+letter-spacing:3px;
+font-size:.8rem;
+color:#ffd6ea;
+margin-bottom:20px;
+}
+
+.main{
+font-size:4rem;
+color:#ffd0e6;
+text-shadow:0 0 25px #ff69b4;
+}
+
+.soft{
+margin-top:15px;
+line-height:1.8;
+color:#ffe6f3;
+}
+
+.line,
+.bigText{
+font-size:1.7rem;
+line-height:1.8;
+color:#fff0f7;
+text-shadow:0 0 15px #ff84c3;
+}
+
+.photo{
+width:min(350px,85vw);
+border-radius:30px;
+margin-bottom:20px;
+box-shadow:0 0 40px rgba(255,105,180,.45);
+}
+
+.wide{
+width:min(650px,95vw);
+height:340px;
+object-fit:cover;
+}
+
+.heartBtn{
+width:150px;
+height:150px;
+border-radius:50%;
+background:rgba(255,255,255,.08);
+display:flex;
+align-items:center;
+justify-content:center;
+margin:30px auto;
+font-size:45px;
+cursor:pointer;
+box-shadow:0 0 40px rgba(255,105,180,.5);
+}
+
+.finalPage{
+position:relative;
+width:100%;
+height:100%;
+}
+
+.bgLove{
+position:absolute;
+width:100%;
+height:100%;
+object-fit:cover;
+opacity:.25;
+filter:blur(2px);
+}
+
+.overlay{
+position:absolute;
+inset:0;
+background:rgba(0,0,0,.45);
+}
+
+.finalContent{
+position:relative;
+z-index:2;
+height:100%;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+padding:20px;
+}
+
+.finalTitle{
+font-size:clamp(3rem,10vw,6rem);
+color:#ffd0e6;
+text-shadow:0 0 30px #ff69b4;
+}
+
+.finalText{
+margin-top:20px;
+font-size:1.5rem;
+line-height:1.8;
+}
+
+.sign{
+margin-top:35px;
+font-size:1.3rem;
+color:#ffd6ea;
+}
+.bgLove{
+    position:absolute;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    opacity:0.18;
+    filter:blur(2px);
+    z-index:0;
+}
+
+.overlay{
+    position:absolute;
+    inset:0;
+    background:rgba(0,0,0,0.45);
+    z-index:1;
+}
+
+.finalContent{
+    position:relative;
+    z-index:2;
+    height:100%;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:20px;
+}
+
+.finalPage{
+    position:relative;
+    width:100%;
+    height:100vh;
+    overflow:hidden;
+}
+
+
+.floatingHeart{
+position:fixed;
+top:-20px;
+color:#ff9ecf;
+animation:fall linear forwards;
+z-index:-1;
+}
+
+@keyframes fall{
+to{
+transform:translateY(110vh) rotate(360deg);
+opacity:0;
+}
+}
+#s0{
+    background-image: url("boy.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    position: relative;
+    min-height:100vh;
+    
+}
+
+#s0::before{
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0,0,0,0.25);
+    display: none;
+}
+
+#s0 .content{
+    position: relative;
+    z-index: 10;
+}
+#s2{
+    background-image:url("romantic.jpg");
+    background-size:cover;
+    background-position:center;
+    background-repeat:no-repeat;
+}
+#s2 .line{
+    color:white;
+    text-shadow:0 0 15px #ff84c3;
+    position:relative;
+    z-index:5;
+}
+
+
+
+
+
+#s3{
+    background-image:
+    linear-gradient(rgba(0,0,0,0.45), rgba(0,0,0,0.45)),
+    url("couple.png");
+
+    background-size:contain;
+    background-position:center;
+    background-repeat:no-repeat;
+}
+
+.finalTitle{
+  text-shadow: 0 0 15px rgba(255, 100, 150, 0.6);
+}
+
+.finalText, .sign{
+  opacity: 0.9;
+}
+body{
+  background: radial-gradient(circle at top, #1a001f, #05010a);
+}
+#s5 .content{
+    position:absolute;
+    bottom:80px;
+    left:50%;
+    transform:translateX(-50%);
+    text-align:center;
+    width:90%;
+}
+
+#s5 .bigText{
+    color:white;
+    font-size:2rem;
+    text-shadow:0 0 10px #ff84c3;
+}
+#lockScreen{
+    position:fixed;
+    inset:0;
+    background:linear-gradient(135deg,#120014,#24002d,#120014);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    z-index:99999;
+}
+
+.lockBox{
+    text-align:center;
+    max-width:400px;
+    padding:30px;
+}
+
+.lockBox h1{
+    color:#ffd6ea;
+    margin-bottom:15px;
+}
+
+.lockBox p{
+    color:white;
+    line-height:1.8;
+    margin-bottom:20px;
+}
+
+.lockBox input{
+    width:100%;
+    padding:14px;
+    border:none;
+    border-radius:12px;
+    margin-bottom:15px;
+    font-size:1rem;
+}
+
+.lockBox button{
+    padding:12px 25px;
+    border:none;
+    border-radius:30px;
+    background:#ff4fa8;
+    color:white;
+    cursor:pointer;
+    font-size:1rem;
+}
+
+#wrongPass{
+    color:#ff9ecf;
+    margin-top:10px;
+}
